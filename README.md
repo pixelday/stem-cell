@@ -1,5 +1,11 @@
 # Stem Cell
 
+---
+
+**NOTICE** This repo is being repurposed for the generic theme and content block library. More changes to come.
+
+---
+
 **A generic, accessible, standards-first front-end foundation that adapts to any brand through design tokens.**
 
 Stem Cell is a web framework designed and built by and for designers and front-end developers, with a strong emphasis on markup quality. Semantics, accessibility, SEO-friendliness, standards compliance, general best practices, and a best-in-class user experience are all essential.

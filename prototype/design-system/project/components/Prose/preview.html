@@ -1,0 +1,53 @@
+<!-- @dsCard group="Content" height=784 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Prose — preview</title>
+<style>
+  body { padding: var(--space-6); }
+  @media (min-width: 48rem) { body { padding: var(--space-10); } }
+</style>
+</head>
+<body>
+<article class="prose prose--size_md">
+<h1 id="writing-for-the-page">Writing for the page</h1>
+<p>A short piece shows the type at work: one sans, DM Sans, from the page title down to the smallest caption.</p>
+<h2 id="start-with-the-content">Start with the content</h2>
+<p>Write in plain Markdown. <code>Prose</code> supplies the rest, from the <a href="https://www.w3.org/WAI/WCAG22/Understanding/use-of-color">underline on every link</a> to the rule beside a quotation.</p>
+<blockquote>
+<p>Make it as plain as you can, then stop.</p>
+</blockquote>
+<ol>
+<li>Tokens decide color, type and space.</li>
+<li>Recipes turn tokens into components.</li>
+<li>Content stays free of class names.</li>
+</ol>
+<pre class="astro-code css-variables" style="background-color:var(--astro-code-background);color:var(--astro-code-foreground); overflow-x: auto;" tabindex="0" data-language="ts"><code><span class="line"><span style="color:var(--astro-code-token-keyword)">import</span><span style="color:var(--astro-code-foreground)"> { prose } </span><span style="color:var(--astro-code-token-keyword)">from</span><span style="color:var(--astro-code-token-string-expression)"> '../styled-system/recipes'</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:var(--astro-code-token-keyword)">const</span><span style="color:var(--astro-code-token-constant)"> article</span><span style="color:var(--astro-code-token-keyword)"> =</span><span style="color:var(--astro-code-token-function)"> prose</span><span style="color:var(--astro-code-foreground)">({ size</span><span style="color:var(--astro-code-token-keyword)">:</span><span style="color:var(--astro-code-token-string-expression)"> 'lg'</span><span style="color:var(--astro-code-foreground)"> })</span></span></code></pre>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table: Size, Body, Use"><table>
+<thead>
+<tr>
+<th style="text-align: left">Size</th>
+<th style="text-align: left">Body</th>
+<th style="text-align: left">Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left"><code>md</code></td>
+<td style="text-align: left">16px on 1.6</td>
+<td style="text-align: left">Documentation, interface copy</td>
+</tr>
+<tr>
+<td style="text-align: left"><code>lg</code></td>
+<td style="text-align: left">18px on 1.7</td>
+<td style="text-align: left">Articles and long reads</td>
+</tr>
+</tbody>
+</table></div>
+
+</article>
+</body>
+</html>

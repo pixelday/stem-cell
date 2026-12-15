@@ -1,0 +1,18 @@
+{
+  "name": "stem-cell-prototype",
+  "private": true,
+  "description": "Stem Cell design system prototype: tokens, components and checks.",
+  "scripts": {
+    "check": "python3 scripts/check_contrast.py && python3 scripts/check_sync.py",
+    "tokens": "python3 scripts/export_dtcg.py && node scripts/validate_dtcg.mjs",
+    "render": "python3 scripts/render/harness.py && node scripts/render/shoot.mjs",
+    "axe": "python3 scripts/render/harness.py && node scripts/render/axe.mjs"
+  },
+  "devDependencies": {
+    "@terrazzo/parser": "2.10.0",
+    "axe-core": "4.10.3",
+    "playwright": "1.63.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

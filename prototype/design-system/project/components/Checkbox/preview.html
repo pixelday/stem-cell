@@ -1,0 +1,25 @@
+<!-- @dsCard group="Forms" height=216 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Checkbox — preview</title>
+<style>
+  body { padding: var(--space-6); }
+  .stack { display: grid; gap: var(--space-2); justify-items: start; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+  var S = window.StemCell, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    h('div', { className: 'stack' },
+      h(S.Checkbox, { name: 'updates', defaultChecked: true }, 'Email me when a page I follow changes'),
+      h(S.Checkbox, { name: 'digest' }, 'Send a weekly digest'),
+      h(S.Checkbox, { name: 'sections', indeterminate: true }, 'All sections (2 of 5 selected)'),
+      h(S.Checkbox, { name: 'locked', defaultChecked: true, disabled: true }, 'Security notices (always on)'),
+      h(S.Checkbox, { name: 'beta', disabled: true }, 'Beta features (not available on this plan)')));
+</script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!-- @dsCard group="Forms" height=312 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Field — preview</title>
+<style>
+  body { padding: var(--space-6); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--space-6); max-width: 720px; align-items: start; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+  var F = window.StemCell.Field, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    h('div', { className: 'grid' },
+      h(F.Root, { name: 'name' },
+        h(F.Label, null, 'Full name'),
+        h(F.Control, { placeholder: 'Ada Lovelace', autoComplete: 'name' }),
+        h(F.Description, null, 'As it should appear on the byline.')),
+      h(F.Root, { name: 'email', invalid: true },
+        h(F.Label, null, 'Email address'),
+        h(F.Control, { type: 'email', defaultValue: 'ada@example', autoComplete: 'email' }),
+        h(F.Error, { match: true }, 'Enter an email address with a domain, like ada@example.com.')),
+      h(F.Root, { name: 'slug', disabled: true },
+        h(F.Label, null, 'Page address'),
+        h(F.Control, { defaultValue: '/field-guide' }),
+        h(F.Description, null, 'Set when the page is first published.')),
+      h(F.Root, { name: 'title', size: 'lg' },
+        h(F.Label, null, 'Headline'),
+        h(F.Control, { defaultValue: 'A field guide to plain text' }),
+        h(F.Description, null, 'Large, for the one field a form is about.'))));
+</script>
+</body>
+</html>

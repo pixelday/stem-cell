@@ -1,0 +1,166 @@
+<!-- @dsCard group="Content" height=4000 page -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Markdown — every element</title>
+<style>
+  body { padding: var(--space-6); }
+  @media (min-width: 48rem) { body { padding: var(--space-10); } }
+</style>
+</head>
+<body>
+<article class="prose prose--size_md">
+<h1 id="a-field-guide-to-plain-text">A field guide to plain text</h1>
+<p>Stem Cell styles everything Markdown can produce, and your content never needs a class name. This page is the proof: one Markdown file, rendered by Astro and wrapped in <code>Prose</code>.</p>
+<h2 id="text">Text</h2>
+<p>Body copy is set in DM Sans, on a measure of about 68 characters. <strong>Strong text</strong> carries weight, <em>emphasis</em> leans, and <em><strong>both</strong></em> can combine. <del>Struck text</del> marks what no longer holds. A <a href="https://docs.astro.build/en/guides/markdown-content/">link</a> is always underlined, so it never depends on color alone, and a bare address such as <a href="https://www.w3.org/TR/WCAG22/">https://www.w3.org/TR/WCAG22/</a> becomes a link too.</p>
+<p>Inline <code>code</code> sits in the mono face on a quiet ground. Keys look like keys: press <kbd>Ctrl</kbd> + <kbd>K</kbd>. You can <mark>highlight a phrase</mark>, write H<sub>2</sub>O or E = mc<sup>2</sup>, and spell out an abbreviation such as <abbr title="Web Content Accessibility Guidelines">WCAG</abbr>.<br>
+A line that ends in two spaces breaks here without starting a new paragraph.</p>
+<h3 id="headings-step-down-in-size">Headings step down in size</h3>
+<p>Every level is set in DM Sans, in bold. Size alone tells the levels apart, so a deep outline stays easy to scan.</p>
+<h4 id="a-fourth-level-heading">A fourth-level heading</h4>
+<p>Use it inside a sub-section, and for the titles of cards and dialogs.</p>
+<h5 id="a-fifth-level-heading">A fifth-level heading</h5>
+<p>It matches long-form body copy in size and differs in weight.</p>
+<h6 id="a-sixth-level-heading">A sixth-level heading</h6>
+<p>The smallest heading is muted. If you need a seventh level, the page needs splitting.</p>
+<h2 id="lists">Lists</h2>
+<ul>
+<li>Unordered lists use a disc.</li>
+<li>A second item, with a nested list:
+<ul>
+<li>A circle marks the second level.
+<ul>
+<li>A square marks the third.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Markers are muted, so the words lead.</li>
+</ul>
+<ol>
+<li>Ordered lists count in numbers.</li>
+<li>A second step, with sub-steps:
+<ol>
+<li>Letters mark the second level.</li>
+<li>They restart inside each parent.</li>
+</ol>
+</li>
+<li>A third step.</li>
+</ol>
+<p>Task lists show state without being controls:</p>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" checked disabled aria-label="Pick the tokens"> Pick the tokens</li>
+<li class="task-list-item"><input type="checkbox" checked disabled aria-label="Check every pair for contrast"> Check every pair for contrast</li>
+<li class="task-list-item"><input type="checkbox" disabled aria-label="Write the content"> Write the content</li>
+</ul>
+<dl>
+  <dt>Token</dt>
+  <dd>A named design decision, such as <code>fg-muted</code> or <code>space-4</code>.</dd>
+  <dt>Recipe</dt>
+  <dd>A component's styles and variants, defined once in the Panda preset.</dd>
+</dl>
+<h2 id="quotations">Quotations</h2>
+<blockquote>
+<p>A design system is a set of decisions made once, written down, and then left alone long enough to be useful.</p>
+<p><cite>The Stem Cell brand book</cite></p>
+</blockquote>
+<p>Quotations can nest, and can hold other blocks:</p>
+<blockquote>
+<p>Start with the content.</p>
+<blockquote>
+<p>Then find the smallest set of styles that carries it.</p>
+</blockquote>
+<ul>
+<li>Tokens first</li>
+<li>Components second</li>
+</ul>
+</blockquote>
+<h2 id="code">Code</h2>
+<p>A fenced block is highlighted by Shiki at build time. Its colors are Stem Cell tokens, so it follows the theme.</p>
+<pre class="astro-code css-variables" style="background-color:var(--astro-code-background);color:var(--astro-code-foreground); overflow-x: auto;" tabindex="0" data-language="ts"><code><span class="line"><span style="color:var(--astro-code-token-comment)">// panda.config.ts</span></span>
+<span class="line"><span style="color:var(--astro-code-token-keyword)">import</span><span style="color:var(--astro-code-foreground)"> { defineConfig } </span><span style="color:var(--astro-code-token-keyword)">from</span><span style="color:var(--astro-code-token-string-expression)"> '@pandacss/dev'</span></span>
+<span class="line"><span style="color:var(--astro-code-token-keyword)">import</span><span style="color:var(--astro-code-foreground)"> { stemCell } </span><span style="color:var(--astro-code-token-keyword)">from</span><span style="color:var(--astro-code-token-string-expression)"> './src/theme/preset'</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:var(--astro-code-token-keyword)">export</span><span style="color:var(--astro-code-token-keyword)"> default</span><span style="color:var(--astro-code-token-function)"> defineConfig</span><span style="color:var(--astro-code-foreground)">({</span></span>
+<span class="line"><span style="color:var(--astro-code-foreground)">  presets</span><span style="color:var(--astro-code-token-keyword)">:</span><span style="color:var(--astro-code-foreground)"> [</span><span style="color:var(--astro-code-token-string-expression)">'@pandacss/preset-base'</span><span style="color:var(--astro-code-token-punctuation)">,</span><span style="color:var(--astro-code-foreground)"> stemCell]</span><span style="color:var(--astro-code-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--astro-code-foreground)">  include</span><span style="color:var(--astro-code-token-keyword)">:</span><span style="color:var(--astro-code-foreground)"> [</span><span style="color:var(--astro-code-token-string-expression)">'./src/**/*.{ts,tsx,astro}'</span><span style="color:var(--astro-code-foreground)">]</span><span style="color:var(--astro-code-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--astro-code-foreground)">  jsxFramework</span><span style="color:var(--astro-code-token-keyword)">:</span><span style="color:var(--astro-code-token-string-expression)"> 'react'</span><span style="color:var(--astro-code-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--astro-code-foreground)">  strictTokens</span><span style="color:var(--astro-code-token-keyword)">:</span><span style="color:var(--astro-code-token-constant)"> true</span><span style="color:var(--astro-code-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--astro-code-foreground)">  outdir</span><span style="color:var(--astro-code-token-keyword)">:</span><span style="color:var(--astro-code-token-string-expression)"> 'styled-system'</span><span style="color:var(--astro-code-token-punctuation)">,</span></span>
+<span class="line"><span style="color:var(--astro-code-foreground)">})</span></span></code></pre>
+<p>A block with no language stays plain, and long lines scroll rather than wrap:</p>
+<pre class="astro-code css-variables" style="background-color:var(--astro-code-background);color:var(--astro-code-foreground); overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>pnpm add -D @pandacss/dev @pandacss/vite @pandacss/preset-base &amp;&amp; pnpm add @base-ui/react react react-dom</span></span></code></pre>
+<h2 id="tables">Tables</h2>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Table: Token, Role, Light, Dark"><table>
+<thead>
+<tr>
+<th style="text-align: left">Token</th>
+<th style="text-align: left">Role</th>
+<th style="text-align: right">Light</th>
+<th style="text-align: right">Dark</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left"><code>fg</code></td>
+<td style="text-align: left">Body copy</td>
+<td style="text-align: right">21.00</td>
+<td style="text-align: right">21.00</td>
+</tr>
+<tr>
+<td style="text-align: left"><code>fg-muted</code></td>
+<td style="text-align: left">Secondary copy</td>
+<td style="text-align: right">5.91</td>
+<td style="text-align: right">9.14</td>
+</tr>
+<tr>
+<td style="text-align: left"><code>accent-text</code></td>
+<td style="text-align: left">Links</td>
+<td style="text-align: right">7.56</td>
+<td style="text-align: right">7.34</td>
+</tr>
+<tr>
+<td style="text-align: left"><code>border-strong</code></td>
+<td style="text-align: left">Control edges</td>
+<td style="text-align: right">3.74</td>
+<td style="text-align: right">5.61</td>
+</tr>
+</tbody>
+</table></div>
+<p>Contrast against <code>bg</code>. Columns align with colons in the delimiter row, and the numbers sit flush right.</p>
+<h2 id="figures">Figures</h2>
+<figure>
+  <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201360%20520%22%3E%3Crect%20width%3D%221360%22%20height%3D%22520%22%20fill%3D%22%23f4f4f4%22%2F%3E%3Cpath%20d%3D%22M80%20400.5H1280%22%20stroke%3D%22%23848484%22%2F%3E%3Crect%20x%3D%2280.0%22%20y%3D%22386.0%22%20width%3D%2272%22%20height%3D%2214.0%22%20rx%3D%224%22%20fill%3D%22%23000000%22%2F%3E%3Ctext%20x%3D%22116.0%22%20y%3D%22444%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2C%20system-ui%2C%20sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23454545%22%3E4%3C%2Ftext%3E%3Crect%20x%3D%22192.8%22%20y%3D%22372.0%22%20width%3D%2272%22%20height%3D%2228.0%22%20rx%3D%224%22%20fill%3D%22%23000000%22%2F%3E%3Ctext%20x%3D%22228.8%22%20y%3D%22444%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2C%20system-ui%2C%20sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23454545%22%3E8%3C%2Ftext%3E%3Crect%20x%3D%22305.6%22%20y%3D%22358.0%22%20width%3D%2272%22%20height%3D%2242.0%22%20rx%3D%224%22%20fill%3D%22%23000000%22%2F%3E%3Ctext%20x%3D%22341.6%22%20y%3D%22444%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2C%20system-ui%2C%20sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23454545%22%3E12%3C%2Ftext%3E%3Crect%20x%3D%22418.4%22%20y%3D%22344.0%22%20width%3D%2272%22%20height%3D%2256.0%22%20rx%3D%224%22%20fill%3D%22%23000000%22%2F%3E%3Ctext%20x%3D%22454.4%22%20y%3D%22444%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2C%20system-ui%2C%20sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23454545%22%3E16%3C%2Ftext%3E%3Crect%20x%3D%22531.2%22%20y%3D%22330.0%22%20width%3D%2272%22%20height%3D%2270.0%22%20rx%3D%224%22%20fill%3D%22%23000000%22%2F%3E%3Ctext%20x%3D%22567.2%22%20y%3D%22444%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2C%20system-ui%2C%20sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23454545%22%3E20%3C%2Ftext%3E%3Crect%20x%3D%22644.0%22%20y%3D%22316.0%22%20width%3D%2272%22%20height%3D%2284.0%22%20rx%3D%224%22%20fill%3D%22%23000000%22%2F%3E%3Ctext%20x%3D%22680.0%22%20y%3D%22444%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2C%20system-ui%2C%20sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23454545%22%3E24%3C%2Ftext%3E%3Crect%20x%3D%22756.8%22%20y%3D%22288.0%22%20width%3D%2272%22%20height%3D%22112.0%22%20rx%3D%224%22%20fill%3D%22%23000000%22%2F%3E%3Ctext%20x%3D%22792.8%22%20y%3D%22444%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2C%20system-ui%2C%20sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23454545%22%3E32%3C%2Ftext%3E%3Crect%20x%3D%22869.6%22%20y%3D%22260.0%22%20width%3D%2272%22%20height%3D%22140.0%22%20rx%3D%224%22%20fill%3D%22%23000000%22%2F%3E%3Ctext%20x%3D%22905.6%22%20y%3D%22444%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2C%20system-ui%2C%20sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23454545%22%3E40%3C%2Ftext%3E%3Crect%20x%3D%22982.4%22%20y%3D%22232.0%22%20width%3D%2272%22%20height%3D%22168.0%22%20rx%3D%224%22%20fill%3D%22%23000000%22%2F%3E%3Ctext%20x%3D%221018.4%22%20y%3D%22444%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2C%20system-ui%2C%20sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23454545%22%3E48%3C%2Ftext%3E%3Crect%20x%3D%221095.2%22%20y%3D%22176.0%22%20width%3D%2272%22%20height%3D%22224.0%22%20rx%3D%224%22%20fill%3D%22%23000000%22%2F%3E%3Ctext%20x%3D%221131.2%22%20y%3D%22444%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2C%20system-ui%2C%20sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23454545%22%3E64%3C%2Ftext%3E%3Crect%20x%3D%221208.0%22%20y%3D%2264.0%22%20width%3D%2272%22%20height%3D%22336.0%22%20rx%3D%224%22%20fill%3D%22%23000000%22%2F%3E%3Ctext%20x%3D%221244.0%22%20y%3D%22444%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2C%20system-ui%2C%20sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23454545%22%3E96%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Eleven bars growing from left to right, one for each step of the spacing scale, from 4 to 96 pixels." width="1360" height="520" />
+  <figcaption>Fig. 1: the spacing scale. Every gap on this page is one of these eleven steps.</figcaption>
+</figure>
+<h2 id="disclosure">Disclosure</h2>
+<details>
+<summary>Why pure black on pure white?</summary>
+<p>Body copy is <code>black</code> on <code>white</code>: 21:1, the most contrast a screen can show and more than four times the 4.5:1 that WCAG 2.2 AA asks for. With the page held to those two, red is the only color on it, so it always reads as a signal.</p>
+</details>
+<h2 id="alerts">Alerts</h2>
+<div class="markdown-alert markdown-alert-note"><p class="markdown-alert-title"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.5v.01"/></svg>Note</p><p>Useful context that a reader can skip without getting stuck.</p></div>
+<div class="markdown-alert markdown-alert-tip"><p class="markdown-alert-title"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 18h5M10.5 21h3"/><path d="M12 3a6 6 0 0 0-3.7 10.7c.7.6 1.2 1.4 1.2 2.3h5c0-.9.5-1.7 1.2-2.3A6 6 0 0 0 12 3z"/></svg>Tip</p><p>A better way to do the thing, with a <a href="https://panda-css.com/docs/concepts/recipes">link to the detail</a>.</p></div>
+<div class="markdown-alert markdown-alert-important"><p class="markdown-alert-title"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5h16v11H13l-4 3.5v-3.5H4z"/><path d="M12 8.5v3M12 14v.01"/></svg>Important</p><p>What the reader has to know for the next step to work.</p></div>
+<div class="markdown-alert markdown-alert-warning"><p class="markdown-alert-title"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 21.5 20h-19z"/><path d="M12 10v4.5M12 17v.01"/></svg>Warning</p><p>Something that needs attention now, before it causes a problem.</p></div>
+<div class="markdown-alert markdown-alert-caution"><p class="markdown-alert-title"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.3 3h7.4L21 8.3v7.4L15.7 21H8.3L3 15.7V8.3z"/><path d="M12 7.5v5.5M12 16v.01"/></svg>Caution</p><p>An action that cannot be undone, such as <code>rm -rf styled-system</code>.</p></div>
+<h2 id="footnotes">Footnotes</h2>
+<p>A claim can point at its source<sup><a href="#user-content-fn-wcag" id="user-content-fnref-wcag" data-footnote-ref aria-describedby="footnote-label">1</a></sup>, and at more than one<sup><a href="#user-content-fn-target" id="user-content-fnref-target" data-footnote-ref aria-describedby="footnote-label">2</a></sup>.</p>
+<hr>
+<p>A horizontal rule marks a change of subject. Nothing follows this one except the notes.</p>
+<section data-footnotes class="footnotes"><h2 class="sr-only" id="footnote-label">Footnotes</h2>
+<ol>
+<li id="user-content-fn-wcag">
+<p>WCAG 2.2, Success Criterion 1.4.3 Contrast (Minimum): text needs 4.5:1, large text 3:1. <a href="#user-content-fnref-wcag" data-footnote-backref="" aria-label="Back to reference 1" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-target">
+<p>WCAG 2.2, Success Criterion 2.5.8 Target Size (Minimum): pointer targets are at least 24 by 24 CSS pixels, with exceptions for links inside a sentence. <a href="#user-content-fnref-target" data-footnote-backref="" aria-label="Back to reference 2" class="data-footnote-backref">↩</a></p>
+</li>
+</ol>
+</section>
+
+</article>
+</body>
+</html>

@@ -1,0 +1,280 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Stem Cell: color roles and shadows for the light theme. Generated; do not edit by hand.",
+  "color": {
+    "$type": "color",
+    "bg": {
+      "$root": {
+        "$value": "{color.white}",
+        "$description": "Page background: `white` paper in the light theme, `black` in the dark."
+      },
+      "subtle": {
+        "$value": "{color.neutral.100}",
+        "$description": "Quiet bands: code blocks, inline code, table header rows, disabled inputs."
+      },
+      "raised": {
+        "$value": "{color.white}",
+        "$description": "Surfaces that sit above the page: cards, popovers, dialogs, text inputs. In the light theme it is the same `white` as `bg`, so give a raised surface a `border` edge."
+      }
+    },
+    "fg": {
+      "$root": {
+        "$value": "{color.black}",
+        "$description": "Headings and body copy on `bg`, `bg-subtle`, `bg-raised`, `highlight`, `accent-subtle` and every other `*-subtle` surface."
+      },
+      "muted": {
+        "$value": "{color.neutral.600}",
+        "$description": "Secondary copy on `bg`, `bg-subtle` and `bg-raised`: captions, hints, placeholders, list markers, table captions."
+      },
+      "disabled": {
+        "$value": "{color.neutral.400}",
+        "$description": "Labels of disabled controls only. Below 4.5:1 on purpose (WCAG exempts inactive controls); never use it for text someone must read."
+      }
+    },
+    "border": {
+      "$root": {
+        "$value": "{color.neutral.300}",
+        "$description": "Hairlines that organize but carry no meaning: dividers, table rules, card and code-block edges."
+      },
+      "strong": {
+        "$value": "{color.neutral.500}",
+        "$description": "Edges that identify a control on `bg`, `bg-subtle` and `bg-raised`: inputs, checkboxes, the off switch track, keyboard keys."
+      }
+    },
+    "accent": {
+      "$root": {
+        "$value": "{color.red.600}",
+        "$description": "Solid brand fill on `bg`, `bg-subtle` and `bg-raised`: primary button, checked checkbox, on switch. One primary action per view."
+      },
+      "hover": {
+        "$value": "{color.red.700}",
+        "$description": "Hover and pressed state of an `accent` fill."
+      },
+      "fg": {
+        "$value": "{color.white}",
+        "$description": "Text and icons on `accent` and `accent-hover`. It turns `black` in the dark theme, where the fill is the full `red`."
+      },
+      "text": {
+        "$value": "{color.red.700}",
+        "$description": "Links and red text or icons on `bg`, `bg-subtle`, `bg-raised` and `accent-subtle`."
+      },
+      "subtle": {
+        "$value": "{color.neutral.200}",
+        "$description": "Marked surface: Important callout, selected row, text selection, the hover ground of a ghost button. A gray step: the palette has no red tint yet."
+      },
+      "border": {
+        "$value": "{color.red.600}",
+        "$description": "Edge of an `accent-subtle` surface."
+      }
+    },
+    "focus": {
+      "$value": "{color.black}",
+      "$description": "Keyboard focus ring on `bg`, `bg-subtle` and `bg-raised`: solid, `focus-width` thick, `focus-offset` clear of the element. Ink rather than red, so a focused field never looks like an invalid one."
+    },
+    "success": {
+      "subtle": {
+        "$value": "{color.neutral.100}",
+        "$description": "Surface of a Tip callout or success message. Gray until a success color is added."
+      },
+      "border": {
+        "$value": "{color.neutral.300}",
+        "$description": "Edge of a `success-subtle` surface. Gray until a success color is added."
+      },
+      "text": {
+        "$value": "{color.black}",
+        "$description": "Success text and icons on `bg`, `bg-subtle`, `bg-raised` and `success-subtle`. Ink until a success color is added, so always pair it with a word or an icon."
+      }
+    },
+    "warning": {
+      "subtle": {
+        "$value": "{color.neutral.100}",
+        "$description": "Surface of a Warning callout. Gray until a warning color is added."
+      },
+      "border": {
+        "$value": "{color.neutral.300}",
+        "$description": "Edge of a `warning-subtle` surface. Gray until a warning color is added."
+      },
+      "text": {
+        "$value": "{color.black}",
+        "$description": "Warning text and icons on `bg`, `bg-subtle`, `bg-raised` and `warning-subtle`. Ink until a warning color is added, so always pair it with a word or an icon."
+      }
+    },
+    "danger": {
+      "subtle": {
+        "$value": "{color.neutral.100}",
+        "$description": "Surface of a Caution callout or error summary. Gray: `danger-border` and `danger-text` carry the red."
+      },
+      "border": {
+        "$value": "{color.red.600}",
+        "$description": "Edge of a `danger-subtle` surface."
+      },
+      "text": {
+        "$value": "{color.red.700}",
+        "$description": "Error text and icons on `bg`, `bg-subtle`, `bg-raised` and `danger-subtle`: field errors, destructive links."
+      },
+      "$root": {
+        "$value": "{color.red.600}",
+        "$description": "Solid destructive fill and the edge of an invalid control on `bg`, `bg-subtle` and `bg-raised`. The same red as `accent` for now, so the label has to say what is destroyed."
+      },
+      "hover": {
+        "$value": "{color.red.700}",
+        "$description": "Hover and pressed state of a `danger` fill."
+      },
+      "fg": {
+        "$value": "{color.white}",
+        "$description": "Text and icons on `danger` and `danger-hover`."
+      }
+    },
+    "highlight": {
+      "$value": "{color.neutral.300}",
+      "$description": "Background of `<mark>`. Text on it stays `fg`. Gray until a highlight color is added."
+    },
+    "syntax": {
+      "comment": {
+        "$value": "{color.neutral.600}",
+        "$description": "Code comments on `bg-subtle`."
+      },
+      "keyword": {
+        "$value": "{color.red.700}",
+        "$description": "Keywords and operators in code on `bg-subtle`. The one red in a code block."
+      },
+      "string": {
+        "$value": "{color.neutral.700}",
+        "$description": "Strings and template expressions in code on `bg-subtle`. Gray until a supplementary color is added."
+      },
+      "constant": {
+        "$value": "{color.black}",
+        "$description": "Numbers, booleans and constants in code on `bg-subtle`. Ink until a supplementary color is added."
+      },
+      "function": {
+        "$value": "{color.black}",
+        "$description": "Function and type names in code on `bg-subtle`. Ink until a supplementary color is added."
+      },
+      "punctuation": {
+        "$value": "{color.neutral.700}",
+        "$description": "Brackets, commas and other punctuation in code on `bg-subtle`."
+      }
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "raised": {
+      "$value": [
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0,
+              0,
+              0
+            ],
+            "alpha": 0.06
+          },
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 1,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 2,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0,
+              0,
+              0
+            ],
+            "alpha": 0.08
+          },
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 4,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 12,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        }
+      ],
+      "$description": "Popovers and menus on `bg-raised`. Everything else separates with a hairline, not a shadow."
+    },
+    "overlay": {
+      "$value": [
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0,
+              0,
+              0
+            ],
+            "alpha": 0.06
+          },
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 2,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 4,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0,
+              0,
+              0
+            ],
+            "alpha": 0.16
+          },
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 16,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 40,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        }
+      ],
+      "$description": "Dialogs and drawers."
+    }
+  }
+}

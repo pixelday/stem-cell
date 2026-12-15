@@ -1,0 +1,914 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Stem Cell: primitives and theme-independent tokens. Generated from design-system/project/tokens.json by scripts/export_dtcg.py; do not edit by hand.",
+  "$extensions": {
+    "stem-cell": {
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "file": "fonts/DMSans-Variable.woff2",
+          "weight": "100 1000",
+          "style": "normal"
+        },
+        {
+          "family": "DM Sans",
+          "file": "fonts/DMSans-Variable-Italic.woff2",
+          "weight": "100 1000",
+          "style": "italic"
+        },
+        {
+          "family": "Atkinson Hyperlegible Mono",
+          "file": "fonts/AtkinsonHyperlegibleMono-Variable.woff2",
+          "weight": "200 800",
+          "style": "normal"
+        },
+        {
+          "family": "Atkinson Hyperlegible Mono",
+          "file": "fonts/AtkinsonHyperlegibleMono-Variable-Italic.woff2",
+          "weight": "200 800",
+          "style": "italic"
+        },
+        {
+          "family": "Special Gothic Condensed One",
+          "file": "fonts/SpecialGothicCondensedOne-Regular.woff2",
+          "weight": "400",
+          "style": "normal"
+        }
+      ],
+      "note": "Font files are self-hosted from design-system/project/fonts. DTCG has no font-file type yet, so they are listed here."
+    }
+  },
+  "color": {
+    "$type": "color",
+    "black": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000"
+      },
+      "$description": "Ink. One of the three colors: text and the focus ring on `white`, and the page itself in the dark theme. Light: `fg`, `focus`, `success-text`, `warning-text`, `syntax-constant`, `syntax-function`. Dark: `bg`, `accent-fg`, `danger-fg`."
+    },
+    "white": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "hex": "#ffffff"
+      },
+      "$description": "Paper. One of the three colors: the page in the light theme, text and the focus ring in the dark. Light: `bg`, `bg-raised`, `accent-fg`, `danger-fg`. Dark: `fg`, `focus`, `success-text`, `warning-text`, `syntax-constant`, `syntax-function`."
+    },
+    "red": {
+      "$root": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0,
+            0
+          ],
+          "hex": "#ff0000"
+        },
+        "$description": "The brand red at full strength, and the one signal color. 3.99:1 on `white`: enough for large text, icons and marks (AA large), too light for body text or for a fill under `white` text. 5.25:1 on `black`: AA for text of any size, AAA for large text. Dark: `accent`, `accent-border`, `danger-border`, `danger`."
+      },
+      "400": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.4,
+            0.4
+          ],
+          "hex": "#ff6666"
+        },
+        "$description": "Red for text on dark grounds: 7.34:1 on `black` (AAA). Dark: `accent-hover`, `accent-text`, `danger-text`, `danger-hover`, `syntax-keyword`."
+      },
+      "600": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.901961,
+            0,
+            0
+          ],
+          "hex": "#e60000"
+        },
+        "$description": "Red for a fill under `white` text and for red marks on light grounds: 4.81:1 on `white` (AA for text of any size, AAA for large text). Light: `accent`, `accent-border`, `danger-border`, `danger`."
+      },
+      "700": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.678431,
+            0,
+            0
+          ],
+          "hex": "#ad0000"
+        },
+        "$description": "Red for text on light grounds: 7.56:1 on `white` (AAA). Light: `accent-hover`, `accent-text`, `danger-text`, `danger-hover`, `syntax-keyword`."
+      }
+    },
+    "neutral": {
+      "50": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.980392,
+            0.980392,
+            0.980392
+          ],
+          "hex": "#fafafa"
+        },
+        "$description": "Gray: `black` and `white` mixed, with no hue of its own. Spare step: no role points here yet."
+      },
+      "100": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.956863,
+            0.956863,
+            0.956863
+          ],
+          "hex": "#f4f4f4"
+        },
+        "$description": "Gray: `black` and `white` mixed, with no hue of its own. Light: `bg-subtle`, `success-subtle`, `warning-subtle`, `danger-subtle`."
+      },
+      "200": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.901961,
+            0.901961,
+            0.901961
+          ],
+          "hex": "#e6e6e6"
+        },
+        "$description": "Gray: `black` and `white` mixed, with no hue of its own. Light: `accent-subtle`."
+      },
+      "300": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.831373,
+            0.831373,
+            0.831373
+          ],
+          "hex": "#d4d4d4"
+        },
+        "$description": "Gray: `black` and `white` mixed, with no hue of its own. Light: `border`, `success-border`, `warning-border`, `highlight`. Dark: `syntax-string`, `syntax-punctuation`."
+      },
+      "400": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.670588,
+            0.670588,
+            0.670588
+          ],
+          "hex": "#ababab"
+        },
+        "$description": "Gray: `black` and `white` mixed, with no hue of its own. Light: `fg-disabled`. Dark: `fg-muted`, `syntax-comment`."
+      },
+      "500": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.517647,
+            0.517647,
+            0.517647
+          ],
+          "hex": "#848484"
+        },
+        "$description": "Gray: `black` and `white` mixed, with no hue of its own. Light: `border-strong`. Dark: `border-strong`."
+      },
+      "600": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.392157,
+            0.392157,
+            0.392157
+          ],
+          "hex": "#646464"
+        },
+        "$description": "Gray: `black` and `white` mixed, with no hue of its own. Light: `fg-muted`, `syntax-comment`. Dark: `fg-disabled`."
+      },
+      "700": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.270588,
+            0.270588,
+            0.270588
+          ],
+          "hex": "#454545"
+        },
+        "$description": "Gray: `black` and `white` mixed, with no hue of its own. Light: `syntax-string`, `syntax-punctuation`. Dark: `border`, `success-border`, `warning-border`, `highlight`."
+      },
+      "800": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.164706,
+            0.164706,
+            0.164706
+          ],
+          "hex": "#2a2a2a"
+        },
+        "$description": "Gray: `black` and `white` mixed, with no hue of its own. Dark: `accent-subtle`."
+      },
+      "900": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.109804,
+            0.109804,
+            0.109804
+          ],
+          "hex": "#1c1c1c"
+        },
+        "$description": "Gray: `black` and `white` mixed, with no hue of its own. Dark: `bg-raised`."
+      },
+      "950": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.062745,
+            0.062745,
+            0.062745
+          ],
+          "hex": "#101010"
+        },
+        "$description": "Gray: `black` and `white` mixed, with no hue of its own. Dark: `bg-subtle`, `success-subtle`, `warning-subtle`, `danger-subtle`."
+      }
+    }
+  },
+  "space": {
+    "$type": "dimension",
+    "1": {
+      "$value": {
+        "value": 0.25,
+        "unit": "rem"
+      },
+      "$description": "4px. Icon to label gap; tight inline padding."
+    },
+    "2": {
+      "$value": {
+        "value": 0.5,
+        "unit": "rem"
+      },
+      "$description": "8px. Gap between a control and its hint; padding of small buttons."
+    },
+    "3": {
+      "$value": {
+        "value": 0.75,
+        "unit": "rem"
+      },
+      "$description": "12px. Table cell padding; gap between list items."
+    },
+    "4": {
+      "$value": {
+        "value": 1,
+        "unit": "rem"
+      },
+      "$description": "16px. Default padding of callouts, code blocks and cards; gap between form fields."
+    },
+    "5": {
+      "$value": {
+        "value": 1.25,
+        "unit": "rem"
+      },
+      "$description": "20px. Flow: the space between two blocks of prose."
+    },
+    "6": {
+      "$value": {
+        "value": 1.5,
+        "unit": "rem"
+      },
+      "$description": "24px. Card padding; page gutter on small screens."
+    },
+    "8": {
+      "$value": {
+        "value": 2,
+        "unit": "rem"
+      },
+      "$description": "32px. Space above `h4`–`h6`; gap between groups of fields."
+    },
+    "10": {
+      "$value": {
+        "value": 2.5,
+        "unit": "rem"
+      },
+      "$description": "40px. Space above `h3`; page gutter on large screens."
+    },
+    "12": {
+      "$value": {
+        "value": 3,
+        "unit": "rem"
+      },
+      "$description": "48px. Space above `h2`; around a horizontal rule."
+    },
+    "16": {
+      "$value": {
+        "value": 4,
+        "unit": "rem"
+      },
+      "$description": "64px. Between page sections; `scroll-margin` that keeps a heading clear of a sticky header."
+    },
+    "24": {
+      "$value": {
+        "value": 6,
+        "unit": "rem"
+      },
+      "$description": "96px. Top and bottom of a page."
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "sm": {
+      "$value": {
+        "value": 0.125,
+        "unit": "rem"
+      },
+      "$description": "2px. Inline code, keyboard keys, checkboxes, `<mark>`."
+    },
+    "md": {
+      "$value": {
+        "value": 0.25,
+        "unit": "rem"
+      },
+      "$description": "4px. Buttons, inputs, callouts, code blocks, images."
+    },
+    "lg": {
+      "$value": {
+        "value": 0.5,
+        "unit": "rem"
+      },
+      "$description": "8px. Cards, popovers, dialogs."
+    },
+    "full": {
+      "$value": {
+        "value": 9999,
+        "unit": "px"
+      },
+      "$description": "Pills only: the switch track and thumb."
+    }
+  },
+  "size": {
+    "$type": "dimension",
+    "measure": {
+      "$type": "number",
+      "$value": 68,
+      "$description": "Maximum line length of prose.",
+      "$extensions": {
+        "stem-cell": {
+          "unit": "ch",
+          "css": "68ch"
+        }
+      }
+    },
+    "content": {
+      "$value": {
+        "value": 72,
+        "unit": "rem"
+      },
+      "$description": "Maximum width of a page."
+    },
+    "control": {
+      "sm": {
+        "$value": {
+          "value": 2,
+          "unit": "rem"
+        },
+        "$description": "32px. Height of small buttons and inputs."
+      },
+      "md": {
+        "$value": {
+          "value": 2.5,
+          "unit": "rem"
+        },
+        "$description": "40px. Default height of buttons and inputs."
+      },
+      "lg": {
+        "$value": {
+          "value": 3,
+          "unit": "rem"
+        },
+        "$description": "48px. Height of large buttons and inputs."
+      }
+    },
+    "target": {
+      "min": {
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$description": "Smallest pointer target (WCAG 2.2 SC 2.5.8). Nothing clickable is smaller in either direction."
+      }
+    },
+    "icon": {
+      "$value": {
+        "value": 1.25,
+        "unit": "rem"
+      },
+      "$description": "20px. Icons beside text."
+    }
+  },
+  "border-width": {
+    "$type": "dimension",
+    "thin": {
+      "$value": {
+        "value": 1,
+        "unit": "px"
+      },
+      "$description": "Hairlines and control edges."
+    },
+    "thick": {
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      },
+      "$description": "Blockquote rule, the rule under a table header, the edge of an invalid control."
+    }
+  },
+  "focus": {
+    "$type": "dimension",
+    "width": {
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      },
+      "$description": "Thickness of the focus ring."
+    },
+    "offset": {
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      },
+      "$description": "Gap between an element and its focus ring."
+    }
+  },
+  "duration": {
+    "$type": "duration",
+    "fast": {
+      "$value": {
+        "value": 120,
+        "unit": "ms"
+      },
+      "$description": "Color and border changes on hover and press."
+    },
+    "base": {
+      "$value": {
+        "value": 200,
+        "unit": "ms"
+      },
+      "$description": "A thumb sliding, a check appearing, a popover opening."
+    },
+    "slow": {
+      "$value": {
+        "value": 320,
+        "unit": "ms"
+      },
+      "$description": "Dialogs and drawers."
+    }
+  },
+  "ease": {
+    "$type": "cubicBezier",
+    "out": {
+      "$value": [
+        0.2,
+        0,
+        0,
+        1
+      ],
+      "$description": "Entering and state changes."
+    },
+    "in": {
+      "$value": [
+        0.4,
+        0,
+        1,
+        1
+      ],
+      "$description": "Leaving."
+    }
+  },
+  "z": {
+    "$type": "number",
+    "sticky": {
+      "$value": 10,
+      "$description": "Sticky headers and table heads."
+    },
+    "popover": {
+      "$value": 20,
+      "$description": "Popovers, menus, tooltips."
+    },
+    "modal": {
+      "$value": 30,
+      "$description": "Dialogs and their backdrop."
+    },
+    "toast": {
+      "$value": 40,
+      "$description": "Toasts, above everything."
+    }
+  },
+  "breakpoint": {
+    "$type": "dimension",
+    "sm": {
+      "$value": {
+        "value": 40,
+        "unit": "rem"
+      },
+      "$description": "640px. Large phones."
+    },
+    "md": {
+      "$value": {
+        "value": 48,
+        "unit": "rem"
+      },
+      "$description": "768px. Tablets; prose gutters widen."
+    },
+    "lg": {
+      "$value": {
+        "value": 64,
+        "unit": "rem"
+      },
+      "$description": "1024px. Laptops; side navigation appears."
+    },
+    "xl": {
+      "$value": {
+        "value": 80,
+        "unit": "rem"
+      },
+      "$description": "1280px. Desktops."
+    }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "display": {
+        "$value": [
+          "DM Sans Variable",
+          "DM Sans",
+          "system-ui",
+          "Segoe UI",
+          "Helvetica",
+          "Arial",
+          "sans-serif"
+        ]
+      },
+      "body": {
+        "$value": [
+          "DM Sans Variable",
+          "DM Sans",
+          "system-ui",
+          "Segoe UI",
+          "Helvetica",
+          "Arial",
+          "sans-serif"
+        ]
+      },
+      "mono": {
+        "$value": [
+          "Atkinson Hyperlegible Mono Variable",
+          "Atkinson Hyperlegible Mono",
+          "ui-monospace",
+          "SFMono-Regular",
+          "Menlo",
+          "Consolas",
+          "monospace"
+        ]
+      }
+    }
+  },
+  "text": {
+    "$type": "typography",
+    "display": {
+      "$value": {
+        "fontFamily": "{font.family.display}",
+        "fontSize": {
+          "value": 4,
+          "unit": "rem"
+        },
+        "fontWeight": 600,
+        "letterSpacing": {
+          "value": -0.08,
+          "unit": "rem"
+        },
+        "lineHeight": 1.1
+      },
+      "$description": "One per page at most: a landing headline or a section opener.",
+      "$extensions": {
+        "stem-cell": {
+          "letterSpacing": "-0.02em",
+          "sample": "Ink, paper and one signal color"
+        }
+      }
+    },
+    "h1": {
+      "$value": {
+        "fontFamily": "{font.family.display}",
+        "fontSize": {
+          "value": 2.5,
+          "unit": "rem"
+        },
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": -0.025,
+          "unit": "rem"
+        },
+        "lineHeight": 1.1
+      },
+      "$description": "Page title. Markdown `#`. One per page.",
+      "$extensions": {
+        "stem-cell": {
+          "letterSpacing": "-0.01em",
+          "sample": "A plain place to start"
+        }
+      }
+    },
+    "h2": {
+      "$value": {
+        "fontFamily": "{font.family.display}",
+        "fontSize": {
+          "value": 1.875,
+          "unit": "rem"
+        },
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": -0.01875,
+          "unit": "rem"
+        },
+        "lineHeight": 1.25
+      },
+      "$description": "Section heading. Markdown `##`.",
+      "$extensions": {
+        "stem-cell": {
+          "letterSpacing": "-0.01em",
+          "sample": "Sections open in bold"
+        }
+      }
+    },
+    "h3": {
+      "$value": {
+        "fontFamily": "{font.family.display}",
+        "fontSize": {
+          "value": 1.5,
+          "unit": "rem"
+        },
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "rem"
+        },
+        "lineHeight": 1.25
+      },
+      "$description": "Sub-section heading. Markdown `###`.",
+      "$extensions": {
+        "stem-cell": {
+          "sample": "Sub-sections stay in the family"
+        }
+      }
+    },
+    "h4": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": {
+          "value": 1.25,
+          "unit": "rem"
+        },
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "rem"
+        },
+        "lineHeight": 1.35
+      },
+      "$description": "Markdown `####`. Also card and dialog titles.",
+      "$extensions": {
+        "stem-cell": {
+          "sample": "Minor headings step down in size"
+        }
+      }
+    },
+    "h5": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": {
+          "value": 1.125,
+          "unit": "rem"
+        },
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "rem"
+        },
+        "lineHeight": 1.35
+      },
+      "$description": "Markdown `#####`.",
+      "$extensions": {
+        "stem-cell": {
+          "sample": "A heading for a short run of text"
+        }
+      }
+    },
+    "h6": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": {
+          "value": 1,
+          "unit": "rem"
+        },
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "rem"
+        },
+        "lineHeight": 1.35
+      },
+      "$description": "Markdown `######`. Set in `fg-muted` so it sits below `h5` at the same size as body.",
+      "$extensions": {
+        "stem-cell": {
+          "sample": "The smallest heading"
+        }
+      }
+    },
+    "lead": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": {
+          "value": 1.25,
+          "unit": "rem"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "rem"
+        },
+        "lineHeight": 1.6
+      },
+      "$description": "The intro under a page title. One per page.",
+      "$extensions": {
+        "stem-cell": {
+          "sample": "An opening paragraph that says what the page is for."
+        }
+      }
+    },
+    "body": {
+      "lg": {
+        "$value": {
+          "fontFamily": "{font.family.body}",
+          "fontSize": {
+            "value": 1.125,
+            "unit": "rem"
+          },
+          "fontWeight": 400,
+          "letterSpacing": {
+            "value": 0,
+            "unit": "rem"
+          },
+          "lineHeight": 1.7
+        },
+        "$description": "Article body: `Prose` at `size=\"lg\"`.",
+        "$extensions": {
+          "stem-cell": {
+            "sample": "Long-form reading text, set a little larger and looser."
+          }
+        }
+      },
+      "$root": {
+        "$value": {
+          "fontFamily": "{font.family.body}",
+          "fontSize": {
+            "value": 1,
+            "unit": "rem"
+          },
+          "fontWeight": 400,
+          "letterSpacing": {
+            "value": 0,
+            "unit": "rem"
+          },
+          "lineHeight": 1.6
+        },
+        "$description": "Default copy everywhere. Never below this size for running text.",
+        "$extensions": {
+          "stem-cell": {
+            "sample": "The default text of the interface and of documentation."
+          }
+        }
+      },
+      "sm": {
+        "$value": {
+          "fontFamily": "{font.family.body}",
+          "fontSize": {
+            "value": 0.875,
+            "unit": "rem"
+          },
+          "fontWeight": 400,
+          "letterSpacing": {
+            "value": 0,
+            "unit": "rem"
+          },
+          "lineHeight": 1.6
+        },
+        "$description": "Table cells, footnotes, hints under a field.",
+        "$extensions": {
+          "stem-cell": {
+            "sample": "Supporting detail, table cells, footnotes."
+          }
+        }
+      }
+    },
+    "caption": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": {
+          "value": 0.8125,
+          "unit": "rem"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "rem"
+        },
+        "lineHeight": 1.6
+      },
+      "$description": "Figure and table captions, timestamps. Short lines only.",
+      "$extensions": {
+        "stem-cell": {
+          "sample": "Fig. 1: a caption sits under what it describes."
+        }
+      }
+    },
+    "label": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": {
+          "value": 0.875,
+          "unit": "rem"
+        },
+        "fontWeight": 600,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "rem"
+        },
+        "lineHeight": 1.35
+      },
+      "$description": "Form labels, button text, table headers, callout titles.",
+      "$extensions": {
+        "stem-cell": {
+          "sample": "Email address"
+        }
+      }
+    },
+    "overline": {
+      "$value": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": {
+          "value": 0.8125,
+          "unit": "rem"
+        },
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": 0.065,
+          "unit": "rem"
+        },
+        "lineHeight": 1.35
+      },
+      "$description": "An eyebrow above a heading. Set in capitals with CSS, never typed in capitals.",
+      "$extensions": {
+        "stem-cell": {
+          "letterSpacing": "0.08em",
+          "sample": "Field notes"
+        }
+      }
+    },
+    "code": {
+      "$value": {
+        "fontFamily": "{font.family.mono}",
+        "fontSize": {
+          "value": 0.875,
+          "unit": "rem"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "rem"
+        },
+        "lineHeight": 1.6
+      },
+      "$description": "Code blocks. Inline code takes 0.9em of the text around it.",
+      "$extensions": {
+        "stem-cell": {
+          "sample": "const measure = \"68ch\""
+        }
+      }
+    }
+  }
+}

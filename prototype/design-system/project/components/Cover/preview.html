@@ -1,0 +1,62 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stem Cell</title>
+<style>
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--bg); color: var(--fg); font-family: var(--font-body); overflow: hidden; }
+  .cover { position: relative; height: 288px; overflow: hidden; }
+  /* the composition: a 480-wide box on the right half of the 960 layout, clear of the name */
+  .art { position: absolute; top: 0; left: 480px; width: 480px; height: 288px; overflow: hidden; }
+  .art svg { display: block; width: 480px; height: 288px; overflow: visible; }
+  .red { fill: var(--accent); }
+  .ink { fill: var(--fg); }
+  .gray { fill: var(--border); }
+  .cell { rx: var(--radius-md); }
+  /* name and tagline in flow, pinned by the block's bottom edge */
+  .words { position: absolute; left: var(--space-6); bottom: var(--space-6); max-width: 440px; }
+  .name { margin: 0; font-family: var(--font-display); font-size: 112px; line-height: .95; font-weight: 600; letter-spacing: -0.02em; color: var(--fg); }
+  .tag { margin: var(--space-2) 0 0 6px; font-size: 14px; line-height: 20px; font-weight: 400; color: var(--fg-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      accent 184×232 bled off the top (the one red, largest) · fg 280×136 bled off the right edge (ink) · border 136×136 bled off the top (gray, for relief) — ≈33% of 960×288
+  arrangement a flush modular grid: each block is a run of cells merged; the red slab at left, gray above ink at right, and the ink row carrying on leftward as single cells
+  pattern     tiles cut by the radius token, some merged, from the name and from "Three colors": thirteen single cells in the block colours (four fg, eight border, one accent — the one red cell)
+  scales      cell space-10 (40), gutter space-2 (8), pitch space-12 (48); merged sides n×48−8 (136, 184, 232, 280); bottom line space-6 above the edge; corners radius-md
+-->
+<rect class="red cell" x="24" y="-16" width="184" height="232" rx="4"/>
+<rect class="gray cell" x="216" y="-16" width="136" height="136" rx="4"/>
+<rect class="ink cell" x="216" y="128" width="280" height="136" rx="4"/>
+<g class="gray">
+<rect class="cell" x="360" y="-16" width="40" height="40" rx="4"/>
+<rect class="cell" x="408" y="-16" width="40" height="40" rx="4"/>
+<rect class="cell" x="456" y="-16" width="40" height="40" rx="4"/>
+<rect class="cell" x="360" y="32" width="40" height="40" rx="4"/>
+<rect class="cell" x="456" y="32" width="40" height="40" rx="4"/>
+<rect class="cell" x="360" y="80" width="40" height="40" rx="4"/>
+<rect class="cell" x="408" y="80" width="40" height="40" rx="4"/>
+<rect class="cell" x="456" y="80" width="40" height="40" rx="4"/>
+</g>
+<rect class="red cell" x="408" y="32" width="40" height="40" rx="4"/>
+<g class="ink">
+<rect class="cell" x="24" y="224" width="40" height="40" rx="4"/>
+<rect class="cell" x="72" y="224" width="40" height="40" rx="4"/>
+<rect class="cell" x="120" y="224" width="40" height="40" rx="4"/>
+<rect class="cell" x="168" y="224" width="40" height="40" rx="4"/>
+</g>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Stem<br>Cell</h1>
+<p class="tag">Black, white and one red.</p>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!-- @dsCard group="Forms" height=192 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Switch — preview</title>
+<style>
+  body { padding: var(--space-6); }
+  .stack { display: grid; gap: var(--space-3); justify-items: start; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+  var S = window.StemCell, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    h('div', { className: 'stack' },
+      h(S.Switch, { name: 'comments', defaultChecked: true }, 'Comments'),
+      h(S.Switch, { name: 'drafts' }, 'Show drafts to editors'),
+      h(S.Switch, { name: 'archive', defaultChecked: true, disabled: true }, 'Archive after one year (set by your organization)'),
+      h(S.Switch, { name: 'indexing', disabled: true }, 'Search engine indexing')));
+</script>
+</body>
+</html>
